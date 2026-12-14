@@ -59,7 +59,7 @@ void loadUserInfo(void) {
 		sendUserInfoToServer(userInfo);
 	}
 	else {
-		//dfsfdsfsdfsdfsdf
+		//return 해야함.
 		logForUserLogin("ERROR: Failed to build user info");
 	}
 
