@@ -59,6 +59,7 @@ void loadUserInfo(void) {
 		sendUserInfoToServer(userInfo);
 	}
 	else {
+		//dfsfds
 		logForUserLogin("ERROR: Failed to build user info");
 	}
 
